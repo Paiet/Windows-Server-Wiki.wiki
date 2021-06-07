@@ -1,0 +1,35 @@
+-   Working with PowerShell?
+    -   Starting Powershell
+        -   Primary technology built into Windows OS
+        -   It is a `command shell` and it is a `scripting language`
+        -   Purpose: Focus is for IT Administration
+            -   automating administrative task
+            -   manage remote computers
+        -   Open Powershell console
+            -   great for running the commands.
+        -   Powershell ISE (advanced environment for running commands and writing scripts)
+            -   auto completion, color coding, list of commands
+            -   write multi-lined scripts (top half)
+            -   output window displayed belowed
+            -   great for development
+    -   Windows Powershell Syntax
+        -   cmdlet: single function that performs single task. i.e. fetching data, changing a configuration in a verb-noun format.
+            -   `get-aduser -identity joey`
+            -   `get-aduser -Filter *`
+            -   `get-aduser -filter * | FT name`
+        -   tab completion: `get-ad` and use tab
+        -   modules: can be imported to give additional commands to manage different technology
+            -   Demonstrate adding a module
+    -   Commands vs. cmdlets
+        -   e.g. `get-mailbox`
+        -   e.g. `get-mailbox -identity lance`
+    -   Stringing commands together
+        -   multiple commands can be strung together: `get-service| sort-object -property Status -descending`
+    -   Symbols in Powershell
+        -   ` (Used in a long command that has to be continued on next line)
+        -   `$` When you declare a variable
+        -   `{}` enclose block of code. sometimes when using `where`
+        -   `()` to execute something first or group expressions
+        -   `;` run multiple commands on a single line
+        -   `%` Use an alias in ForEach-Object
+        -   `?` alias for Where-object
